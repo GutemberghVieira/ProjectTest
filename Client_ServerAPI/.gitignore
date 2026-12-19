@@ -1,0 +1,10 @@
+nor_modules/
+
+.env
+.env.*
+!*env.example
+!*env.local
+
+git rm --cached .env
+git rm --cached .env.*
+git commit -m "Remover .env do Rastreamento"
